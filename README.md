@@ -19,14 +19,7 @@ nix develop github:siduck/st
 # Arch
 pacman -S gd
 
-# Fedora (or Red-Hat based)
-dnf install gd-devel libXft-devel
-
-# SUSE (or openSUSE)
-zypper in -t pattern devel_basis
-zypper in gd-devel libXft-devel harfbuzz-devel
-
-# Install font-symbola and libXft-bgra
+# Install ttf-hack-nerd
 ```
 
 ## Try it out!
